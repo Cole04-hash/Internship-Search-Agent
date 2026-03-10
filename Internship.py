@@ -314,7 +314,7 @@ def main() -> None:
     # 2. User input
     field, location, work_type = collect_user_input()
 
-    # 3. Search
+    # 3. Internship Search
     try:
         raw = search_internships(config, field, location, work_type)
     except RuntimeError as exc:
