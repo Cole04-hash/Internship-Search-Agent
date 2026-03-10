@@ -1,11 +1,9 @@
 # Internship-Search-Agent
-# 🎓 Internship Search Agent
+# Internship Search Agent
 
 An AI-powered command line tool that searches for internships using **SerpAPI** and provides personalised career advice using **OpenAI**. Simply enter your field, location, and preferred work type — the agent does the rest.
 
----
-
-## 📋 Table of Contents
+## Table of Contents
 
 - [Overview](#overview)
 - [Features](#features)
@@ -29,13 +27,13 @@ The Internship Search Agent is a Python command line application that automates 
 
 ## Features
 
-- 🔍 **Live job search** — fetches real internship listings from Google Jobs via SerpAPI
-- 🧹 **Automatic deduplication** — removes duplicate listings so you never see the same job twice
-- 🤖 **AI career coaching** — uses OpenAI to identify the top 3 opportunities and give application tips
-- 💾 **Safe file saving** — saves results to a JSON file using a crash-safe writing method
-- ✅ **Input validation** — sanitizes and validates all user input before processing
-- 🌍 **Multi-language support** — handles job listings with non-English characters correctly
-- ⚠️ **Graceful error handling** — handles failures at every step without crashing
+- **Live job search** — fetches real internship listings from Google Jobs via SerpAPI
+- **Automatic deduplication** — removes duplicate listings so you never see the same job twice
+- **AI career coaching** — uses OpenAI to identify the top 3 opportunities and give application tips
+- **Safe file saving** — saves results to a JSON file using a crash-safe writing method
+- **Input validation** — sanitizes and validates all user input before processing
+- **Multi-language support** — handles job listings with non-English characters correctly
+- **Graceful error handling** — handles failures at every step without crashing
 
 ---
 
@@ -85,7 +83,7 @@ OPENAI_API_KEY=your_openai_api_key_here
 - Get your SerpAPI key from [serpapi.com](https://serpapi.com/manage-api-key)
 - Get your OpenAI key from [platform.openai.com](https://platform.openai.com/api-keys)
 
-> ⚠️ **Important:** Never share your `Api.env` file or commit it to GitHub. Add it to your `.gitignore` file to keep your API keys private.
+> **Important:** Never share your `Api.env` file or commit it to GitHub. Add it to your `.gitignore` file to keep your API keys private.
 
 **3. Add `Api.env` to your `.gitignore`:**
 ```
