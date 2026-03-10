@@ -1,7 +1,7 @@
 # Internship-Search-Agent
 # Internship Search Agent
 
-An AI-powered command line tool that searches for internships using **SerpAPI** and provides personalised career advice using **OpenAI**. Simply enter your field, location, and preferred work type — the agent does the rest.
+An AI-powered command line tool that searches for internships using **SerpAPI** and provides personalised career advice using **OpenAI**. Simply enter your field, location, and preferred work type the agent does the rest.
 
 ## Table of Contents
 
